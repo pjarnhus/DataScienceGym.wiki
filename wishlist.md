@@ -2,7 +2,6 @@
 * pandas IO
 * pandas melt/pivot
 * pandas cut/qcut
-* pandas missing values
 * pandas datetime
 * pandas eval
 * pandas clip
