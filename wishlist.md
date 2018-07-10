@@ -1,5 +1,4 @@
 * lambda functions
-* pandas IO
 * pandas melt/pivot
 * pandas cut/qcut
 * pandas datetime
