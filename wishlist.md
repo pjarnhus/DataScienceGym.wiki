@@ -11,3 +11,4 @@
 * pandas descriptive statistics
 * map/reduce
 * pandas layout and colour
+* pandas query
