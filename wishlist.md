@@ -1,5 +1,4 @@
 * lambda functions
-* pandas melt/pivot
 * pandas cut/qcut
 * pandas datetime
 * pandas eval
