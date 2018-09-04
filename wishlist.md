@@ -1,6 +1,5 @@
 * lambda functions
 * pandas cut/qcut
-* pandas datetime
 * pandas eval
 * pandas clip
 * pandas describe
